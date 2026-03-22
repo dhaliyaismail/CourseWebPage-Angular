@@ -1,0 +1,20 @@
+  <div class="container d-flex justify-content-around flex-wrap gap-4">
+@for (item of courses; track item.id) {
+<div class="card" style="width: 18rem;">
+  <img src="{{item.image}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{item.title}}</h5>
+    <p class="card-text">{{item.description}}</p>
+    <div class="d-flex justify-content-center">
+  <a href="#" class="btn btn-primary">Learn More</a>
+</div>
+  </div>
+  </div>
+} 
+@empty {
+<li>There are no items.</li>
+}
+  </div>
+  
+
+
